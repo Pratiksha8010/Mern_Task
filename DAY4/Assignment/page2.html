@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<style>
+    
+/* Body Styling */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: slateblue;
+    font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+/* Login Card */
+.card {
+    background-color: #f8fafc;
+    max-width: 320px;
+    padding: 20px;
+
+    margin: 100px auto;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Card Body */
+.card-body {
+    width: 100%;
+}
+
+/* Heading */
+.header {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Subtitle */
+.substitle {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Form Fields */
+.form-field {
+    margin-bottom: 16px;
+}
+
+/* Labels */
+.form-label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 7px;
+}
+
+/* Input Fields */
+.form-control {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Login Button */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #667eea;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Button Hover */
+input[type="submit"]:hover {
+    background-color: #5269d8;
+}
+
+
+</style>
+<body>
+    <div  class="container">
+         <section class="card" style="max-width: 320px">
+
+  <div class="card-body">
+    <p class="header">Welcome Back!</p>
+    <p class="substitle">Login to your account</p>
+<div class="form-field">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Enter your email">
+</div>
+
+<div class="form-field">
+  <label for="inputPassword5" class="form-label">Password</label>
+  <input type="password" id="inputPassword5" class="form-control" aria-describedby="passwordHelpBlock" placeholder="Enter your password">
+</div>
+
+<div class="form-field">
+    <input type="submit" value="Login">
+ </div>
+ <p class="substitle">Don't have an account? Register</p>
+  </div>
+</section>
+    </div>
+   
+    
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container  ">
+  <div class="card justify-content-lg-center row mb-3" style="width: 18rem;">
+  <div class="card-body">
+    <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">ID</label>
+  <input type="email" class="form-control" id="inputid" placeholder="Enter ID">
+</div>
+
+  <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Name</label>
+  <input type="email" class="form-control" id="inputname" placeholder="Enter Name">
+</div>
+
+  <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Author</label>
+  <input type="email" class="form-control" id="inputauthor" placeholder="Enter Author">
+</div>
+
+  <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Price</label>
+  <input type="email" class="form-control" id="inputprice" placeholder="Enter Price">
+</div>
+<button type="button" class="btn btn-info" onclick="saveproduct()">Submit</button>
+
+
+  </div>
+</div>
+    
+   <div class="border rounded-3 overflow-auto">
+<table class="table table-striped mb-0">
+  <thead>
+    <tr>
+      <th scope="col">ID</th>
+      <th scope="col">Name</th>
+      <th scope="col">Author</th>
+      <th scope="col">Price</th>
+    </tr>
+  </thead>
+  <tbody id="tbody_id"></tbody>
+  <tfoot id="tfoot_id"></tfoot>
+</table>
+</div>
+    
+
+
+<script>
+    function saveproduct(){
+        const id=document.getElementById("inputid").value
+        const name=document.getElementById("inputname").value
+        const author=document.getElementById("inputauthor").value
+        const price=document.getElementById("inputprice").value
+        const tbody=document.getElementById("tbody_id")
+        const row=
+        `<tr>
+            <td>${id}</td>
+            <td>${name}</td>
+            <td>${author}</td>
+            <td>${price}</td>
+            </tr>`
+            tbody.innerHTML +=row
+    }
+
+   
+</script>
+    
+</body>
+</html>
